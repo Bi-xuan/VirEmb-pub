@@ -1,0 +1,16 @@
+{
+  "pPHM": 0.25,
+  "aPHM": 0.25,
+  "Surface Ectoderm": 0.25,
+  "ST": 0.25,
+  "Pericardium": 0.25,
+  "NCC": 0.25,
+  "Hepatocyte": 0.25,
+  "Gut Endoderm": 0.25,
+  "OFT-CM": 1.5,
+  "RV-CM": 1.5,
+  "LV-CM": 1.5,
+  "SV-CM": 1.5,
+  "AVC-CM": 1.5,
+  "IFT-CM": 1.5
+}

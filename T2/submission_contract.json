@@ -1,0 +1,20 @@
+{
+  "board": {
+    "key": "T2:embryo:test_interp",
+    "label": "T2 embryo \u00b7 interpolation, test (E7.75)",
+    "task": "T2",
+    "setting": "embryo",
+    "split": "test",
+    "n_genes": 497,
+    "genes_file": "T2__embryo__test_interp.genes.txt",
+    "genes_sha256": "68d63317ac18edac",
+    "needs_coords": true,
+    "obs_required": [],
+    "obsm_required": [
+      "spatial_3D"
+    ],
+    "min_cells": 1000,
+    "max_cells": 5000
+  },
+  "panel_url": "https://virtualembryo.ai/challenge/panels/T2__embryo__test_interp.genes.txt"
+}
